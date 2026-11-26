@@ -1,6 +1,6 @@
 import { Phone } from "lucide-react";
 import ctaTowTruckGarage from "@/assets/cta-tow-truck-garage.jpg";
-import { COMPANY } from "@/data/megatron";
+import { COMPANY } from "@/data/guincho-tuca";
 import { Reveal } from "@/components/Reveal";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
@@ -16,8 +16,8 @@ export function CtaBannerSection() {
             </h2>
             <div className="mt-4 h-1 w-14 bg-primary" aria-hidden="true" />
             <p className="mt-5 text-sm leading-relaxed text-secondary-foreground/85 sm:text-base">
-              Estamos disponíveis 24 horas, de segunda a segunda, em Blumenau e região. Entre em
-              contato pelo WhatsApp!
+              O carro não pode seguir viagem? Chame o Tuca pelo WhatsApp. O atendimento funciona 24
+              horas em Itajaí.
             </p>
             <div className="mt-8">
               <a
@@ -38,7 +38,7 @@ export function CtaBannerSection() {
           <div className="relative min-h-[260px] flex-1 overflow-hidden bg-surface-black sm:min-h-[340px]">
             <img
               src={ctaTowTruckGarage}
-              alt="Imagem ilustrativa de caminhão guincho plataforma pronto para atendimento"
+              alt="Caminhão plataforma usado para reboque de veículos"
               loading="lazy"
               className="h-full w-full object-cover"
             />
@@ -47,7 +47,7 @@ export function CtaBannerSection() {
           <div className="grid grid-cols-1 items-center bg-primary text-primary-foreground sm:grid-cols-12">
             <div className="px-6 py-6 sm:col-span-7 sm:px-8">
               <p className="text-xs font-bold tracking-wider uppercase sm:text-sm">
-                FALE COM A MEGATRON GUINCHOS
+                FALE COM O GUINCHO TUCA
               </p>
               <p className="mt-1 inline-flex items-center gap-2 text-2xl font-extrabold tracking-tight text-primary-foreground sm:text-3xl">
                 <Phone className="h-5 w-5 shrink-0" aria-hidden="true" />

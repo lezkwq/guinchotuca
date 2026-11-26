@@ -1,24 +1,24 @@
-import megatronLogo from "@/assets/megatron-logo.png";
+import { Truck } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-interface MegatronLogoProps {
+interface GuinchoTucaLogoProps {
   size?: "sm" | "lg";
   className?: string;
 }
 
-export function MegatronLogo({ size = "sm", className }: MegatronLogoProps) {
+export function GuinchoTucaLogo({ size = "sm", className }: GuinchoTucaLogoProps) {
   const isLarge = size === "lg";
 
   return (
     <div className={cn("inline-flex items-center gap-2.5 select-none", className)}>
-      <img
-        src={megatronLogo}
-        alt="Logotipo Megatron Guinchos"
+      <span
         className={cn(
+          "flex shrink-0 items-center justify-center rounded-sm bg-primary text-primary-foreground",
           isLarge ? "h-12 w-12" : "h-9 w-9",
-          "shrink-0 rounded-sm object-contain",
         )}
-      />
+      >
+        <Truck className={isLarge ? "h-6 w-6" : "h-5 w-5"} aria-hidden="true" />
+      </span>
 
       <div className="flex flex-col leading-none">
         <span
@@ -27,7 +27,7 @@ export function MegatronLogo({ size = "sm", className }: MegatronLogoProps) {
             isLarge ? "text-xl" : "text-base",
           )}
         >
-          MEGATRON
+          GUINCHO
         </span>
         <span
           className={cn(
@@ -35,7 +35,7 @@ export function MegatronLogo({ size = "sm", className }: MegatronLogoProps) {
             isLarge ? "mt-0.5 text-xs" : "mt-0.5 text-[10px]",
           )}
         >
-          GUINCHOS
+          TUCA
         </span>
       </div>
     </div>

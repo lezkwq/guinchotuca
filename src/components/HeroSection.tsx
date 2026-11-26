@@ -1,22 +1,17 @@
 import {
   CarFront,
-  LifeBuoy,
   MapPin,
-  Package,
-  ShieldAlert,
   Truck,
 } from "lucide-react";
-import megatronHero from "@/assets/megatron-hero.jpg";
-import megatronHeroMobile from "@/assets/megatron-hero-mobile.jpg";
-import { COMPANY, HERO_SERVICES } from "@/data/megatron";
+import tucaHero from "@/assets/megatron-hero.jpg";
+import tucaHeroMobile from "@/assets/megatron-hero-mobile.jpg";
+import { COMPANY, HERO_SERVICES } from "@/data/guincho-tuca";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
 const SERVICE_ICONS = {
-  lifeBuoy: LifeBuoy,
-  shieldAlert: ShieldAlert,
   truck: Truck,
   carFront: CarFront,
-  package: Package,
+  mapPin: MapPin,
 } as const;
 
 export function HeroSection() {
@@ -27,14 +22,14 @@ export function HeroSection() {
           {/* Left ~70%: Full-bleed tow truck photography (horizontal on desktop, 9:16 vertical on mobile) + dark overlay + headline */}
           <div className="relative flex min-h-[520px] items-center lg:col-span-7">
             <img
-              src={megatronHeroMobile}
-              alt="Caminhão guincho plataforma da Megatron Guinchos transportando automóvel em Blumenau"
+              src={tucaHeroMobile}
+              alt="Guincho plataforma transportando um carro"
               fetchPriority="high"
               className="animate-hero-zoom absolute inset-0 h-full w-full object-cover object-center md:hidden"
             />
             <img
-              src={megatronHero}
-              alt="Caminhão guincho plataforma da Megatron Guinchos transportando automóvel em Blumenau"
+              src={tucaHero}
+              alt="Guincho plataforma transportando um carro"
               fetchPriority="high"
               className="animate-hero-zoom absolute inset-0 hidden h-full w-full object-cover object-[58%_55%] md:block"
             />
@@ -44,19 +39,18 @@ export function HeroSection() {
               <div className="max-w-2xl">
                 <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-primary/40 bg-surface-black/65 px-3.5 py-1.5 text-xs font-semibold tracking-wider text-primary uppercase backdrop-blur-xs">
                   <span className="h-2 w-2 rounded-full bg-primary" aria-hidden="true" />
-                  Atendimento 24 horas • De segunda a segunda
+                  Atendimento 24 horas • Todos os dias
                 </div>
 
                 <div className="border-l-4 border-primary pl-4 sm:pl-5">
                   <h1 className="text-3xl font-extrabold tracking-tight text-secondary-foreground sm:text-5xl lg:text-[3.25rem] lg:leading-[1.1]">
-                    GUINCHO 24 HORAS EM BLUMENAU E REGIÃO
+                    GUINCHO TUCA: REBOQUE 24 HORAS EM ITAJAÍ
                   </h1>
                 </div>
 
                 <p className="mt-5 max-w-xl text-base leading-relaxed text-secondary-foreground/90 sm:text-lg">
-                  Precisando de guincho em Blumenau e região? Trabalhamos com auto socorro,
-                  resgate, guinchos, reboques e transporte de veículos, 24 horas, de segunda a
-                  segunda.
+                  Deu problema com o carro? O Guincho Tuca atende 24 horas em Itajaí. Chame pelo
+                  WhatsApp e conte onde você está e o que aconteceu.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-3.5">
@@ -120,7 +114,7 @@ export function HeroSection() {
       >
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-5 sm:flex-row sm:px-6 lg:px-8">
           <p className="text-center text-base font-bold tracking-tight text-foreground sm:text-left sm:text-lg lg:text-xl">
-            MEGATRON GUINCHOS: AUTO SOCORRO, GUINCHO E REBOQUE 24 HORAS
+            GUINCHO TUCA: REBOQUE DE CARROS 24 HORAS EM ITAJAÍ
           </p>
           <a
             href={COMPANY.whatsappHref}

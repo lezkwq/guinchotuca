@@ -81,21 +81,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Megatron Guinchos | Guincho 24 Horas, Auto Socorro e Reboque em Blumenau SC" },
+      { title: "Guincho Tuca | Reboque 24 Horas em Itajaí SC" },
       {
         name: "description",
         content:
-          "Precisando de guincho em Blumenau e região? A Megatron Guinchos oferece auto socorro, resgate veicular, guincho, reboque, transporte de veículos e cargas 24 horas, de segunda a segunda.",
+          "Precisa de reboque em Itajaí? O Guincho Tuca atende 24 horas. Ligue ou chame no WhatsApp (47) 98473-4267.",
       },
-      { name: "author", content: "Megatron Guinchos" },
+      { name: "author", content: "Guincho Tuca" },
       {
         property: "og:title",
-        content: "Megatron Guinchos | Guincho 24 Horas, Auto Socorro e Reboque em Blumenau SC",
+        content: "Guincho Tuca | Reboque 24 Horas em Itajaí SC",
       },
       {
         property: "og:description",
         content:
-          "Precisando de guincho em Blumenau e região? Auto socorro, resgate veicular, guincho, reboque, transporte de veículos e cargas 24 horas, de segunda a segunda.",
+          "Reboque de carros em Itajaí, com atendimento 24 horas todos os dias.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -111,7 +111,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.png", type: "image/png" },
+      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
     ],
   }),
   shellComponent: RootShell,

@@ -8,23 +8,22 @@ import { ReviewsSection } from "@/components/ReviewsSection";
 import { FaqSection } from "@/components/FaqSection";
 import { Footer } from "@/components/Footer";
 import { FloatingContactBar } from "@/components/FloatingContactBar";
-import { COMPANY } from "@/data/megatron";
+import { COMPANY } from "@/data/guincho-tuca";
 
 const LOCAL_BUSINESS_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "AutomotiveBusiness",
   name: COMPANY.name,
   description:
-    "Auto socorro, resgate veicular, guincho e reboque, transporte de veículos e transporte local de cargas em Blumenau e região com atendimento 24 horas, de segunda a segunda.",
-  telephone: "+55-47-99176-2721",
-  taxID: COMPANY.cnpj,
+    "Guincho e reboque de carros em Itajaí, com atendimento 24 horas todos os dias.",
+  telephone: "+55-47-98473-4267",
   areaServed: COMPANY.region,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "251, Salto Weissbach",
-    addressLocality: "Blumenau",
+    streetAddress: "Rua Victor Zaguini, 453 - Dom Bosco",
+    addressLocality: "Itajaí",
     addressRegion: "SC",
-    postalCode: "89032-142",
+    postalCode: "88307-080",
     addressCountry: "BR",
   },
   openingHoursSpecification: {
@@ -44,27 +43,27 @@ const LOCAL_BUSINESS_SCHEMA = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "5.0",
-    reviewCount: "14",
+    reviewCount: "5",
   },
 };
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Megatron Guinchos | Guincho 24 Horas, Auto Socorro e Reboque em Blumenau SC" },
+      { title: "Guincho Tuca | Reboque 24 Horas em Itajaí SC" },
       {
         name: "description",
         content:
-          "Precisando de guincho em Blumenau e região? A Megatron Guinchos oferece auto socorro, resgate veicular, guincho, reboque, transporte de veículos e cargas 24 horas, de segunda a segunda. Fale pelo WhatsApp (47) 99176-2721.",
+          "Precisa de reboque em Itajaí? O Guincho Tuca atende 24 horas. Ligue ou chame no WhatsApp (47) 98473-4267.",
       },
       {
         property: "og:title",
-        content: "Megatron Guinchos | Guincho 24 Horas, Auto Socorro e Reboque em Blumenau SC",
+        content: "Guincho Tuca | Reboque 24 Horas em Itajaí SC",
       },
       {
         property: "og:description",
         content:
-          "Auto socorro, resgate veicular, guincho e reboque, transporte de veículos e cargas em Blumenau e região. Atendimento 24 horas, de segunda a segunda.",
+          "Reboque de carros em Itajaí, com atendimento 24 horas todos os dias.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

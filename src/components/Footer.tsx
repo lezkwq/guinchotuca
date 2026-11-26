@@ -1,6 +1,6 @@
 import { Clock, MapPin, Navigation, Phone } from "lucide-react";
-import { COMPANY } from "@/data/megatron";
-import { MegatronLogo } from "@/components/MegatronLogo";
+import { COMPANY } from "@/data/guincho-tuca";
+import { GuinchoTucaLogo } from "@/components/GuinchoTucaLogo";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
 const FOOTER_LINKS = [
@@ -19,13 +19,10 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-3 lg:gap-14">
           {/* Column 1: Visual identity */}
           <div>
-            <MegatronLogo size="lg" />
+            <GuinchoTucaLogo size="lg" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-secondary-foreground/75">
-              Atendimento 24 horas, de segunda a segunda, em Blumenau e região. Conte com a
-              Megatron Guinchos quando precisar.
-            </p>
-            <p className="mt-3 text-xs font-medium text-secondary-foreground/60">
-              CNPJ: {COMPANY.cnpj}
+              Reboque de carros em Itajaí, com atendimento 24 horas. Quando precisar, fale direto
+              com o Tuca.
             </p>
             <div className="mt-5 flex items-center gap-3">
               <a
@@ -82,7 +79,7 @@ export function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <Clock className="mt-0.5 h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
-                <span>Funcionamento: 24 horas, de segunda a segunda</span>
+                <span>Atendimento 24 horas, todos os dias</span>
               </li>
             </ul>
 
@@ -112,7 +109,7 @@ export function Footer() {
 
       <div className="border-t border-secondary-foreground/10">
         <div className="mx-auto max-w-7xl px-4 py-5 text-center text-xs text-secondary-foreground/60 sm:px-6 lg:px-8">
-          © 2026 Megatron Guinchos • CNPJ: {COMPANY.cnpj} • Todos os direitos reservados.
+          © 2026 Guincho Tuca • Todos os direitos reservados.
         </div>
       </div>
     </footer>

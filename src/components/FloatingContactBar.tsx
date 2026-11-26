@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { COMPANY } from "@/data/megatron";
+import { COMPANY } from "@/data/guincho-tuca";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { cn } from "@/lib/utils";
 

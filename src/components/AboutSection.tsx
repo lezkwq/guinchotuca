@@ -1,6 +1,6 @@
 import { Star } from "lucide-react";
 import aboutFlatbedTruck from "@/assets/about-flatbed-truck.jpg";
-import { COMPANY } from "@/data/megatron";
+import { COMPANY } from "@/data/guincho-tuca";
 import { Reveal } from "@/components/Reveal";
 
 export function AboutSection() {
@@ -9,7 +9,7 @@ export function AboutSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center">
           <h2 className="text-2xl font-extrabold tracking-tight text-foreground uppercase sm:text-3xl lg:text-4xl">
-            SOBRE A MEGATRON GUINCHOS
+            SOBRE O GUINCHO TUCA
           </h2>
           <div className="mx-auto mt-3.5 h-1 w-14 bg-primary" aria-hidden="true" />
         </Reveal>
@@ -17,18 +17,20 @@ export function AboutSection() {
         <div className="mt-12 grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
           <Reveal className="space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
             <p className="font-medium text-foreground">
-              Precisando de guincho em Blumenau e região? A Megatron Guinchos trabalha com auto
-              socorro, resgate veicular, guinchos, reboques, transporte de veículos e transporte
-              local de cargas.
+              Quando o carro para, a gente sabe que você precisa de ajuda sem complicação. O Guincho
+              Tuca trabalha com reboque de carros e atende 24 horas em Itajaí.
             </p>
             <p>
-              Com atendimento 24 horas, de segunda a segunda, estamos disponíveis para atender sua
-              solicitação nos momentos mais inesperados, buscando oferecer um atendimento atencioso,
-              ágil e cuidadoso.
+              Pelo telefone ou WhatsApp, você fala direto com o Tuca. Conte onde está, o que
+              aconteceu e para onde o veículo precisa ir para consultar o atendimento.
             </p>
             <p>
-              Nosso compromisso é atender cada solicitação com responsabilidade, cuidado no
-              transporte e respeito ao cliente em Blumenau e região.
+              Quem já chamou destaca a rapidez, a educação no atendimento e o preço justo. É assim
+              que o Tuca quer ajudar: com atenção e respeito, em qualquer hora do dia.
+            </p>
+            <p>
+              Todo mundo é bem-vindo: o Guincho Tuca acolhe a comunidade LGBTQ+ e busca oferecer um
+              atendimento seguro e respeitoso para todas as pessoas.
             </p>
           </Reveal>
 
@@ -43,8 +45,7 @@ export function AboutSection() {
                 />
               </div>
               <figcaption className="border-t border-border bg-card px-5 py-4 text-xs leading-relaxed text-muted-foreground sm:text-sm">
-                Atendimento focado em cuidado durante o embarque, transporte seguro do veículo e
-                clareza em cada etapa do serviço. <span className="italic">(Imagem ilustrativa.)</span>
+                  Um reboque para o seu carro, com atendimento 24 horas. <span className="italic">(Imagem ilustrativa.)</span>
               </figcaption>
             </figure>
           </Reveal>
@@ -56,7 +57,7 @@ export function AboutSection() {
             <div className="flex flex-col items-center justify-center bg-primary px-6 py-9 text-center text-primary-foreground sm:py-10">
               <span className="text-4xl font-extrabold tracking-tight sm:text-5xl">24 HORAS</span>
               <span className="mt-2 text-xs font-semibold tracking-wider uppercase sm:text-sm">
-                Atendimento 24 horas • De segunda a segunda
+                Atendimento 24 horas • Todos os dias
               </span>
             </div>
 
@@ -70,7 +71,7 @@ export function AboutSection() {
                 {COMPANY.rating} ESTRELAS
               </span>
               <span className="mt-2 text-xs font-medium text-secondary-foreground/85 sm:text-sm">
-                Avaliação no Google • {COMPANY.reviewCount} avaliações de clientes
+                Nota no Google • {COMPANY.reviewCount} avaliações
               </span>
             </div>
           </div>

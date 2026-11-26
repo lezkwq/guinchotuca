@@ -1,5 +1,5 @@
 import { ExternalLink, Star } from "lucide-react";
-import { COMPANY, REVIEWS } from "@/data/megatron";
+import { COMPANY, REVIEWS } from "@/data/guincho-tuca";
 import { Reveal } from "@/components/Reveal";
 
 export function ReviewsSection() {
@@ -8,7 +8,7 @@ export function ReviewsSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center">
           <h2 className="text-2xl font-extrabold tracking-tight text-foreground uppercase sm:text-3xl lg:text-4xl">
-            O QUE DIZEM NOSSOS CLIENTES
+            QUEM JÁ CHAMOU, RECOMENDA
           </h2>
           <div className="mx-auto mt-3.5 h-1 w-14 bg-primary" aria-hidden="true" />
 
@@ -40,6 +40,11 @@ export function ReviewsSection() {
                   <blockquote className="mt-4 text-center text-sm leading-relaxed text-muted-foreground">
                     "{review.text}"
                   </blockquote>
+                  {review.detail && (
+                    <p className="mt-2 text-center text-xs font-medium text-muted-foreground">
+                      {review.detail}
+                    </p>
+                  )}
                 </div>
 
                 <p className="mt-5 border-t border-border pt-3 text-center text-xs font-bold tracking-wide text-foreground">

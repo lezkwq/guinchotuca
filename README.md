@@ -1,6 +1,6 @@
-# megatronguinchos
+# Guincho Tuca
 
-crie esse site baseado no prompt utilizando a imagem de referencia
+Site institucional do Guincho Tuca, com informações de reboque de carros e atendimento 24 horas em Itajaí - SC.
 
 This project was built with [Lovable](https://lovable.dev).
 

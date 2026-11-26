@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
-import { COMPANY, NAV_ITEMS } from "@/data/megatron";
-import { MegatronLogo } from "@/components/MegatronLogo";
+import { COMPANY, NAV_ITEMS } from "@/data/guincho-tuca";
+import { GuinchoTucaLogo } from "@/components/GuinchoTucaLogo";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { cn } from "@/lib/utils";
 
@@ -28,10 +28,10 @@ export function Header() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
           href="#inicio"
-          aria-label="Megatron Guinchos - Ir para o início"
+          aria-label="Guincho Tuca - Ir para o início"
           className="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
         >
-          <MegatronLogo size="sm" />
+          <GuinchoTucaLogo size="sm" />
         </a>
 
         <nav aria-label="Navegação principal" className="hidden items-center gap-7 md:flex">
