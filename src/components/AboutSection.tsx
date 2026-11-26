@@ -1,7 +1,7 @@
 import { Star } from "lucide-react";
-import aboutFlatbedTruck from "@/assets/about-flatbed-truck.jpg";
 import { COMPANY } from "@/data/guincho-tuca";
 import { Reveal } from "@/components/Reveal";
+import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
 export function AboutSection() {
   return (
@@ -14,8 +14,8 @@ export function AboutSection() {
           <div className="mx-auto mt-3.5 h-1 w-14 bg-primary" aria-hidden="true" />
         </Reveal>
 
-        <div className="mt-12 grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
-          <Reveal className="space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+        <div className="mx-auto mt-10 max-w-3xl">
+          <Reveal className="space-y-4 text-center text-sm leading-relaxed text-muted-foreground sm:text-base">
             <p className="font-medium text-foreground">
               Quando o carro para, a gente sabe que você precisa de ajuda sem complicação. O Guincho
               Tuca trabalha com reboque de carros e atende 24 horas em Itajaí.
@@ -33,21 +33,16 @@ export function AboutSection() {
               atendimento seguro e respeitoso para todas as pessoas.
             </p>
           </Reveal>
-
-          <Reveal delayMs={100}>
-            <figure className="overflow-hidden rounded-lg border border-border bg-card shadow-md">
-              <div className="aspect-video w-full overflow-hidden bg-surface-light">
-                <img
-                  src={aboutFlatbedTruck}
-                  alt="Imagem ilustrativa de caminhão guincho plataforma"
-                  loading="lazy"
-                  className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
-                />
-              </div>
-              <figcaption className="border-t border-border bg-card px-5 py-4 text-xs leading-relaxed text-muted-foreground sm:text-sm">
-                  Um reboque para o seu carro, com atendimento 24 horas. <span className="italic">(Imagem ilustrativa.)</span>
-              </figcaption>
-            </figure>
+          <Reveal delayMs={100} className="mt-7 text-center">
+            <a
+              href={COMPANY.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-brand px-7 py-3 text-sm uppercase"
+            >
+              <WhatsAppIcon className="h-5 w-5" />
+              FALAR COM O TUCA
+            </a>
           </Reveal>
         </div>
 

@@ -1,5 +1,3 @@
-import reboque from "@/assets/megatron-reboque.jpg";
-
 const WHATSAPP_MESSAGE =
   "Oi! Encontrei o Guincho Tuca pelo site e preciso de um reboque. Pode me ajudar?";
 
@@ -23,7 +21,7 @@ export const COMPANY = {
 export const NAV_ITEMS = [
   { label: "Início", href: "#inicio" },
   { label: "Sobre Nós", href: "#sobre" },
-  { label: "Serviços", href: "#servicos" },
+  { label: "Como pedir", href: "#como-pedir" },
   { label: "Avaliações", href: "#avaliacoes" },
   { label: "Contato", href: "#contato" },
 ] as const;
@@ -46,17 +44,6 @@ export const HERO_SERVICES = [
     title: "Em Itajaí",
     description: "Base no bairro Dom Bosco. Consulte seu atendimento.",
     icon: "mapPin" as const,
-  },
-];
-
-export const SPECIALIZED_SERVICES = [
-  {
-    id: "reboque-carros",
-    title: "REBOQUE DE CARROS",
-    description:
-      "Se o carro não consegue seguir viagem, o Guincho Tuca está disponível 24 horas para ajudar com o reboque. Chame pelo WhatsApp, conte o que aconteceu e informe onde você está.",
-    image: reboque,
-    alt: "Guincho plataforma transportando um carro",
   },
 ];
 

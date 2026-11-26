@@ -1,61 +1,73 @@
-import { COMPANY, SPECIALIZED_SERVICES } from "@/data/guincho-tuca";
+import { MapPin, MessageCircle, Route } from "lucide-react";
+import { COMPANY } from "@/data/guincho-tuca";
 import { Reveal } from "@/components/Reveal";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
+const HOW_TO_REQUEST = [
+  {
+    title: "Chame no WhatsApp",
+    description: "Você fala direto com o Tuca, a qualquer hora do dia.",
+    icon: MessageCircle,
+  },
+  {
+    title: "Envie sua localização",
+    description: "Conte onde o carro está e para onde precisa ser levado.",
+    icon: MapPin,
+  },
+  {
+    title: "Combine o atendimento",
+    description: "O Tuca confirma as informações e orienta os próximos passos.",
+    icon: Route,
+  },
+];
+
 export function ServicesSection() {
   return (
-    <section id="servicos" className="border-t border-border bg-background py-16 sm:py-20 lg:py-24">
+    <section id="como-pedir" className="border-t border-border bg-surface-light py-16 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <Reveal className="text-center">
-          <h2 className="text-2xl font-extrabold tracking-tight text-foreground uppercase sm:text-3xl lg:text-4xl">
-            NOSSOS SERVIÇOS
+          <p className="text-xs font-bold tracking-[0.18em] text-primary-hover uppercase">
+            REBOQUE DE CARROS 24 HORAS EM ITAJAÍ
+          </p>
+          <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl lg:text-4xl">
+            PRECISA DE AJUDA? É SÓ CHAMAR.
           </h2>
           <div className="mx-auto mt-3.5 h-1 w-14 bg-primary" aria-hidden="true" />
           <p className="mx-auto mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">
-            Reboque de carros com atendimento 24 horas em Itajaí. Chame o Tuca e explique o que
-            aconteceu.
+            Mande uma mensagem com os detalhes do reboque e receba orientação direto do Tuca.
           </p>
         </Reveal>
 
-        <div className="mx-auto mt-12 grid max-w-2xl grid-cols-1 gap-8">
-          {SPECIALIZED_SERVICES.map((service, index) => {
+        <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
+          {HOW_TO_REQUEST.map((step, index) => {
+            const Icon = step.icon;
             return (
-              <Reveal key={service.id} delayMs={index * 80}>
-                <article className="group flex h-full flex-col overflow-hidden rounded-lg border border-border bg-card shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg">
-                  <div className="aspect-video w-full overflow-hidden bg-surface-light">
-                    <img
-                      src={service.image}
-                      alt={service.alt}
-                      loading="lazy"
-                      className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                    />
-                  </div>
-
-                  <div className="flex flex-1 flex-col p-6">
-                    <h3 className="text-base font-extrabold tracking-wide text-foreground uppercase sm:text-lg">
-                      {service.title}
-                    </h3>
-                    <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">
-                      {service.description}
-                    </p>
-
-                    <div className="mt-6">
-                      <a
-                        href={COMPANY.whatsappHref}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn-brand px-5 py-2.5 text-xs uppercase"
-                      >
-                        <WhatsAppIcon className="h-4 w-4" />
-                        SOLICITAR NO WHATSAPP
-                      </a>
-                    </div>
-                  </div>
+              <Reveal key={step.title} delayMs={index * 80}>
+                <article className="h-full rounded-lg border border-border bg-card p-6 shadow-sm">
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-md bg-primary text-primary-foreground">
+                    <Icon className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <h3 className="mt-4 text-base font-bold text-foreground">{step.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    {step.description}
+                  </p>
                 </article>
               </Reveal>
             );
           })}
         </div>
+
+        <Reveal className="mt-8 text-center">
+          <a
+            href={COMPANY.whatsappHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-brand px-7 py-3.5 text-sm uppercase sm:text-base"
+          >
+            <WhatsAppIcon className="h-5 w-5" />
+            CHAMAR NO WHATSAPP
+          </a>
+        </Reveal>
       </div>
     </section>
   );

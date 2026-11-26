@@ -3,8 +3,8 @@ import {
   MapPin,
   Truck,
 } from "lucide-react";
-import tucaHero from "@/assets/megatron-hero.jpg";
-import tucaHeroMobile from "@/assets/megatron-hero-mobile.jpg";
+import tucaHero from "@/assets/guincho-tuca-desktop.jpg";
+import tucaHeroMobile from "@/assets/guincho-tuca-mobile.jpg";
 import { COMPANY, HERO_SERVICES } from "@/data/guincho-tuca";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 
@@ -23,13 +23,13 @@ export function HeroSection() {
           <div className="relative flex min-h-[520px] items-center lg:col-span-7">
             <img
               src={tucaHeroMobile}
-              alt="Guincho plataforma transportando um carro"
+              alt="Carro amarelo do Guincho Tuca rebocando um automóvel"
               fetchPriority="high"
               className="animate-hero-zoom absolute inset-0 h-full w-full object-cover object-center md:hidden"
             />
             <img
               src={tucaHero}
-              alt="Guincho plataforma transportando um carro"
+              alt="Carro amarelo do Guincho Tuca rebocando um automóvel"
               fetchPriority="high"
               className="animate-hero-zoom absolute inset-0 hidden h-full w-full object-cover object-[58%_55%] md:block"
             />
@@ -75,11 +75,11 @@ export function HeroSection() {
 
           {/* Right ~30%: Solid yellow services sidebar panel */}
           <aside
-            aria-label="Nossos serviços em destaque"
+            aria-label="Atendimento e contato"
             className="flex flex-col justify-center bg-primary px-7 py-9 text-primary-foreground sm:px-10 lg:col-span-3 lg:px-7 xl:px-9"
           >
             <h2 className="text-xl font-extrabold tracking-wide uppercase sm:text-2xl">
-              NOSSOS SERVIÇOS
+              CONTE COM O TUCA
             </h2>
             <div className="mt-2.5 h-1 w-12 bg-surface-black" aria-hidden="true" />
 

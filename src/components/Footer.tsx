@@ -6,7 +6,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 const FOOTER_LINKS = [
   { label: "Início", href: "#inicio" },
   { label: "Sobre Nós", href: "#sobre" },
-  { label: "Serviços", href: "#servicos" },
+  { label: "Como pedir", href: "#como-pedir" },
   { label: "Avaliações", href: "#avaliacoes" },
   { label: "Perguntas Frequentes", href: "#perguntas-frequentes" },
   { label: "Contato", href: "#contato" },
